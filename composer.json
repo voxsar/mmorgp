@@ -8,7 +8,7 @@
         "php": "^7.3|^8.0",
         "alkhachatryan/laravel-web-console": "^3.3",
         "fruitcake/laravel-cors": "^2.0",
-        "guzzlehttp/guzzle": "^7.0.1",
+        "guzzlehttp/guzzle": "^8.7.0",
         "infureal/artisan-gui": "2.0.0@beta",
         "laravel/framework": "^8.54",
         "laravel/sanctum": "^2.11",
